@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bun Asteroids</title>
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: #000;
+        color: #fff;
+        font-family: monospace;
+      }
+      #ui {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        pointer-events: none;
+      }
+      #instructions {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        pointer-events: none;
+        opacity: 0.7;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/three"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="ui">Connecting...</div>
+    <div id="instructions">
+      ARROWS: Move/Rotate | SPACE: Shoot | ENTER: Respawn
+    </div>
+    <script type="module" src="/public/client.js"></script>
+  </body>
+</html>
